@@ -11,9 +11,11 @@ module AoC.Solutions
 
 import AoC.Solution (Solution)
 import qualified AoC.Y2015.Day01
+import qualified AoC.Y2026.Day01
 
 -- | Every solution, keyed by @(year, day)@.
 solutions :: [((Int, Int), Solution)]
 solutions =
-  [ ((2015, 1), AoC.Y2015.Day01.solution)
+  [ ((2015, 1), AoC.Y2015.Day01.solution),
+    ((2026, 1), AoC.Y2026.Day01.solution)
   ]
