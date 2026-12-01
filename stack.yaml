@@ -1,0 +1,4 @@
+# Stackage LTS 24 ships GHC 9.10.3.
+snapshot: lts-24.69
+packages:
+  - .

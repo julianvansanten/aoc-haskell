@@ -1,0 +1,19 @@
+{- |
+Module      : AoC.Solutions
+Description : Registry of all solutions.
+
+Both the @aoc@ executable and the test suite read this list. A solution that
+is not registered here is neither run nor tested.
+-}
+module AoC.Solutions
+  ( solutions
+  ) where
+
+import AoC.Solution (Solution)
+import qualified AoC.Y2015.Day01
+
+-- | Every solution, keyed by @(year, day)@.
+solutions :: [((Int, Int), Solution)]
+solutions =
+  [ ((2015, 1), AoC.Y2015.Day01.solution)
+  ]

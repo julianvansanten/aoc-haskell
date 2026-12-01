@@ -1,0 +1,6 @@
+.stack-work/
+*.cabal
+# Puzzle inputs are personal and may not be redistributed.
+inputs/
+# Session token.
+.aoc-token

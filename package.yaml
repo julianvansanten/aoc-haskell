@@ -1,0 +1,32 @@
+name: aoc-haskell
+version: 0.1.0.0
+synopsis: Advent of Code solutions with example-based tests
+description: See the "AoC" module for the project structure and workflow.
+
+ghc-options: -Wall
+
+dependencies:
+  - base >= 4.7 && < 5
+
+library:
+  source-dirs: src
+  dependencies:
+    - bytestring
+    - directory
+    - filepath
+    - http-conduit
+
+executables:
+  aoc:
+    main: Main.hs
+    source-dirs: app
+    dependencies:
+      - aoc-haskell
+
+tests:
+  aoc-test:
+    main: Spec.hs
+    source-dirs: test
+    dependencies:
+      - aoc-haskell
+      - hspec
