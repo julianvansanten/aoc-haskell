@@ -5,3 +5,4 @@ inputs/
 # Session token.
 .aoc-token
 dist-newstyle/
+.vscode/
