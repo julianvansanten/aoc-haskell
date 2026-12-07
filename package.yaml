@@ -28,6 +28,8 @@ tests:
   aoc-test:
     main: Spec.hs
     source-dirs: test
+    build-tools: hspec-discover
     dependencies:
       - aoc-haskell
       - hspec
+      - QuickCheck
