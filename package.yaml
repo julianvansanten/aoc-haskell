@@ -13,6 +13,7 @@ library:
   build-tools: aoc-haskell:aoc-discover
   dependencies:
     - containers
+    - split
     - bytestring
     - directory
     - filepath
