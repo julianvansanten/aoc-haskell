@@ -10,6 +10,7 @@ dependencies:
 
 library:
   source-dirs: src
+  build-tools: aoc-haskell:aoc-discover
   dependencies:
     - containers
     - bytestring
@@ -18,6 +19,12 @@ library:
     - http-conduit
 
 executables:
+  aoc-discover:
+    main: Main.hs
+    source-dirs: discover
+    dependencies:
+      - directory
+      - filepath
   aoc:
     main: Main.hs
     source-dirs: app
